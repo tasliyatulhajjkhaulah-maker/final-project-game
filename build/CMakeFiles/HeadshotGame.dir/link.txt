@@ -1,0 +1,3 @@
+D:\APPS\Strawberry\c\bin\cmake.exe -E rm -f CMakeFiles\HeadshotGame.dir/objects.a
+D:\APPS\msys\ucrt64\bin\ar.exe qc CMakeFiles\HeadshotGame.dir/objects.a @CMakeFiles\HeadshotGame.dir\objects1.rsp
+D:\APPS\msys\ucrt64\bin\c++.exe -g -Wl,--whole-archive CMakeFiles\HeadshotGame.dir/objects.a -Wl,--no-whole-archive -o HeadshotGame.exe -Wl,--out-implib,libHeadshotGame.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\HeadshotGame.dir\linkLibs.rsp

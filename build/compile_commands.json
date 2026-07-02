@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/c++/Mini Project Game/build",
+  "command": "D:\\APPS\\msys\\ucrt64\\bin\\c++.exe  @CMakeFiles/HeadshotGame.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\HeadshotGame.dir\\src\\main.cpp.obj -c \"D:\\c++\\Mini Project Game\\src\\main.cpp\"",
+  "file": "D:/c++/Mini Project Game/src/main.cpp",
+  "output": "CMakeFiles/HeadshotGame.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/c++/Mini Project Game/build",
+  "command": "D:\\APPS\\msys\\ucrt64\\bin\\c++.exe  @CMakeFiles/HeadshotGame.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\HeadshotGame.dir\\src\\Game.cpp.obj -c \"D:\\c++\\Mini Project Game\\src\\Game.cpp\"",
+  "file": "D:/c++/Mini Project Game/src/Game.cpp",
+  "output": "CMakeFiles/HeadshotGame.dir/src/Game.cpp.obj"
+}
+]

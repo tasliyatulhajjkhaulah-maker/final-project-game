@@ -1,0 +1,8 @@
+{
+    "cmake.configureSettings": {
+        "CMAKE_TOOLCHAIN_FILE": "D:/vcpkg/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-mingw-dynamic"
+    },
+    "cmake.generator": "MinGW Makefiles",
+    "cmake.sourceDirectory": "D:/c++/Mini Project Game"
+}
